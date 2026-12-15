@@ -1,0 +1,630 @@
+/* =====================================
+   1. GENERAL WEBSITE STYLING
+===================================== */
+
+/* The universal selector applies these rules to every element.
+   box-sizing makes element sizing easier to control. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.7;
+}
+
+
+/* Main green colour used throughout the website */
+
+:root {
+    --main-green: #168447;
+    --dark-green: #0d5930;
+    --light-green: #eaf7ef;
+    --white: #ffffff;
+    --dark: #183b29;
+}
+
+
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
+
+header {
+    background-color: var(--white);
+    padding: 18px 8%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--dark-green);
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--main-green);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--main-green);
+}
+
+.login-btn {
+    background-color: var(--main-green);
+    color: white;
+    padding: 10px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.login-btn:hover {
+    background-color: var(--dark-green);
+}
+
+
+/* =====================================
+   3. HOME SECTION
+===================================== */
+
+.hero {
+    min-height: 520px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: var(--light-green);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: var(--main-green);
+}
+
+.hero-content p {
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: var(--main-green);
+    color: white;
+}
+
+.primary-btn:hover {
+    background-color: var(--dark-green);
+}
+
+.secondary-btn {
+    border: 2px solid var(--main-green);
+    color: var(--main-green);
+}
+
+.secondary-btn:hover {
+    background-color: var(--main-green);
+    color: white;
+}
+
+
+/* Decorative home section illustration */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tech-box {
+    width: 100%;
+    max-width: 400px;
+    min-height: 280px;
+    background-color: var(--main-green);
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tech-box span {
+    font-size: 75px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tech-box h3 {
+    font-size: 23px;
+}
+
+
+/* =====================================
+   4. GENERAL SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: var(--dark-green);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #666666;
+}
+
+
+/* =====================================
+   5. ABOUT SECTION
+===================================== */
+
+.about {
+    padding: 80px 8%;
+}
+
+.about-content {
+    display: grid;
+
+    /* Creates two columns of equal width */
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text h3 {
+    color: var(--main-green);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 18px;
+}
+
+.about-text .primary-btn {
+    margin-top: 10px;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.info-box {
+    padding: 25px;
+    background-color: var(--light-green);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.info-box h3 {
+    color: var(--main-green);
+    font-size: 30px;
+}
+
+.info-box p {
+    font-weight: bold;
+}
+
+
+/* =====================================
+   6. COURSES SECTION
+===================================== */
+
+.courses {
+    padding: 80px 8%;
+    background-color: #f8fbf9;
+}
+
+.course-container {
+    display: grid;
+
+    /* Displays three cards in each row on large screens */
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    border: 1px solid #e4eee7;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.09);
+}
+
+.course-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #666666;
+    margin-bottom: 18px;
+}
+
+.course-card a {
+    color: var(--main-green);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   7. SERVICES SECTION
+===================================== */
+
+.services {
+    padding: 80px 8%;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 30px;
+    background-color: var(--light-green);
+    border-radius: 10px;
+    border-bottom: 4px solid var(--main-green);
+}
+
+.service-card h3 {
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   8. WHY CHOOSE US SECTION
+===================================== */
+
+.why-us {
+    padding: 70px 8%;
+    background-color: var(--dark-green);
+    color: white;
+    text-align: center;
+}
+
+.why-us h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.why-container h3 {
+    color: #a9edbf;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   9. LOGIN AND REGISTRATION SECTION
+===================================== */
+
+.account-section {
+    padding: 80px 8%;
+    background-color: var(--light-green);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.account-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.account-box h2 {
+    color: var(--dark-green);
+    margin-bottom: 8px;
+}
+
+.account-box>p {
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+.account-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.account-box label {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.account-box input {
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.account-box input:focus {
+    outline: none;
+    border-color: var(--main-green);
+}
+
+.form-btn {
+    background-color: var(--main-green);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-btn:hover {
+    background-color: var(--dark-green);
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-note a {
+    color: var(--main-green);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   10. CONTACT SECTION
+===================================== */
+
+.contact {
+    padding: 80px 8%;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    justify-content: center;
+}
+
+.contact-content h3 {
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-content: flex-start;
+}
+
+.social-links h3 {
+    width: 100%;
+}
+
+.social-links a {
+    display: inline-block;
+    background-color: var(--main-green);
+    color: white;
+    padding: 9px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background-color: var(--dark-green);
+}
+
+
+/* =====================================
+   11. FOOTER
+===================================== */
+
+footer {
+    background-color: var(--dark-green);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer h3 span {
+    color: #a9edbf;
+}
+
+footer p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   12. RESPONSIVE DESIGN
+===================================== */
+
+/* For tablets and medium-sized screens */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* For mobile phones */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .about-content,
+    .course-container,
+    .service-container,
+    .why-container,
+    .account-section,
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .courses,
+    .services,
+    .contact {
+        padding: 55px 6%;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .account-box {
+        padding: 25px 20px;
+    }
+
+}
